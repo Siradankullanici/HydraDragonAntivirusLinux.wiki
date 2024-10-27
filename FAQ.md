@@ -1,7 +1,9 @@
 ### FAQ:
 **Does this collect data?**
-- No.
+- No. Only freshclam (ClamAV signature updater) collects some data for updating signatures.
 
+**Is this just a another ClamAV wrapper?**
+- No. We wrap ClamAV, but that's not the only thing we've wrapped. I have my own things too. It's quite a complex project.
 **How do I use it?**
 - Look the Installation from Wiki first [Installation](https://github.com/HydraDragonAntivirus/HydraDragonAV/wiki\Installation)
 
@@ -18,7 +20,7 @@
 - I don't usually encounter this problem, please create an issue. It's probably due to new version of YARA-X.
 
 **Supported Linux distribution versions?**
-- You can use anything you want but we recommend use Ubuntu 24.04 LTS
+- You can use anything you want but we recommend use Ubuntu 24.04.1 LTS
 
 **Minimum RAM?**
 - 8GB RAM is the minimum because I am using Llama3.2-1B locally. I strongly recommend 8GB RAM.
