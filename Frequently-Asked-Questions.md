@@ -6,7 +6,7 @@
 - No. We wrap ClamAV, but that's not the only thing we've wrapped. I have my own things too. It's quite a complex project.
 
 ### How do I use it?
-- Look the Installation from Wiki first [Installation](https://github.com/HydraDragonAntivirus/HydraDragonAV/wiki\Installation)
+- Look the Installation from Wiki first [Installation](https://github.com/HydraDragonAntivirus/HydraDragonAV/wiki/Installation)
 
 ### How good is it?
 - It's very good at static analysis, better than Dr.Web and Comodo, but Norton and Kaspersky are better than my product at static and dynamic analysis. In dynamic analysis, it is excellent at detecting unknown malware and clearly better than ClamAV in static analysis. ClamAV doesn't have dynamic analysis. It's the best Turkish and open source malware analysis product but it's very aggressive.
